@@ -1,0 +1,51 @@
+{
+  "name": "electrop-zip",
+  "version": "1.0.0",
+  "description": "基于 Electron 的跨平台解压缩工具",
+  "main": ".vite/build/main/main.js",
+  "scripts": {
+    "start": "electron-forge start",
+    "package": "electron-forge package",
+    "make": "electron-forge make",
+    "lint": "eslint . --ext .ts,.tsx"
+  },
+  "keywords": [
+    "electron",
+    "zip",
+    "archive",
+    "extract"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@electron-forge/cli": "^7.0.0",
+    "@electron-forge/maker-deb": "^7.0.0",
+    "@electron-forge/maker-rpm": "^7.0.0",
+    "@electron-forge/maker-squirrel": "^7.0.0",
+    "@electron-forge/maker-zip": "^7.0.0",
+    "@electron-forge/plugin-auto-unpack-natives": "^7.0.0",
+    "@electron-forge/plugin-vite": "^7.0.0",
+    "@types/node": "^20.10.0",
+    "@types/react": "^18.2.45",
+    "@types/react-dom": "^18.2.18",
+    "@vitejs/plugin-react": "^4.2.1",
+    "electron": "^28.0.0",
+    "eslint": "^8.56.0",
+    "eslint-plugin-react": "^7.33.2",
+    "typescript": "^5.3.3",
+    "vite": "^5.0.8"
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.2.6",
+    "adm-zip": "^0.5.10",
+    "antd": "^5.12.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tar": "^6.2.0",
+    "tar-fs": "^3.0.0",
+    "yauzl": "^2.10.0",
+    "yazl": "^2.5.1",
+    "zustand": "^4.4.7"
+  }
+}
+
